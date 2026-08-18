@@ -1,0 +1,9 @@
+# Keep the repository LF-only so Windows machines and Linux CI agree.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+*.pdf binary
